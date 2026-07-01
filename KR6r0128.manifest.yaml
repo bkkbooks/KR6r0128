@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6r0128/v1
+canonical_location: https://kanripo.org/bkk/KR6r0128/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 寺塔記
+  identifiers:
+    alt_id:
+    - T51n2093
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2093.xml
+    old_id: T51n2093
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0128_000.yaml, hash: 'sha256:18c9f8ffb58dc52e2874a7f5d40dc8601bbd4a45938e6e8ec6a1e56dddbd8509'}
+  - {seq: 1, filename: KR6r0128_001.yaml, hash: 'sha256:e47f7c98171f2a0d66f1c148cc0d14c52cc1c243086d94362c9f4cee9ed6335c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0128_001.markers.yaml, hash: 'sha256:a4a27e99fc7815fc8ad43c477fe4bbd1c3de666da23bb41da6cbbe5c701436e6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0128_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1982
+  label: 寺塔記
+  type: juan
+  level: 1
+hash: sha256:6e30cb2aa433a4fb0b62a8ba7e4a46f6efe96ce7afda94cf82ae8f609c52bba4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
