@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0128_000.yaml, hash: 'sha256:18c9f8ffb58dc52e2874a7f5d40dc8601bbd4a45938e6e8ec6a1e56dddbd8509'}
-  - {seq: 1, filename: KR6r0128_001.yaml, hash: 'sha256:e47f7c98171f2a0d66f1c148cc0d14c52cc1c243086d94362c9f4cee9ed6335c'}
+  - {seq: 1, filename: KR6r0128_001.yaml, hash: 'sha256:610bd2e473207ec98e80fe0880b7973d988637eb6e77a1f7ccde199e43f52d9c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0128_001.markers.yaml, hash: 'sha256:a4a27e99fc7815fc8ad43c477fe4bbd1c3de666da23bb41da6cbbe5c701436e6'}
+  - {seq: 0, role: markers, filename: assets/KR6r0128_000.markers.yaml, hash: 'sha256:67bef44eda8dd6ce4cb195da7dc775107bdccb915257b1da0b01af93401b1f43'}
+  - {seq: 1, role: markers, filename: assets/KR6r0128_001.markers.yaml, hash: 'sha256:ce5024189e3a3b292477309af684fee0861d22426fc9917d5fedd05848951e95'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 寺塔記
   type: juan
   level: 1
-hash: sha256:6e30cb2aa433a4fb0b62a8ba7e4a46f6efe96ce7afda94cf82ae8f609c52bba4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f678626e81fff5227d40294e2b57c8102fb47f49cc92f1373be0ce5ebc661385
