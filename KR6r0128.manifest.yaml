@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0128/v1
 canonical_location: https://kanripo.org/bkk/KR6r0128/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 寺塔記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0128_000.yaml, hash: 'sha256:18c9f8ffb58dc52e2874a7f5d40dc8601bbd4a45938e6e8ec6a1e56dddbd8509'}
-  - {seq: 1, filename: KR6r0128_001.yaml, hash: 'sha256:610bd2e473207ec98e80fe0880b7973d988637eb6e77a1f7ccde199e43f52d9c'}
+  - {seq: 1, filename: KR6r0128_001.yaml, hash: 'sha256:f14f9bf7ac1d9af7a2f76160cd83092f7390c528824cfc864bc37c69d61d31ae'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6r0128_000.markers.yaml, hash: 'sha256:67bef44eda8dd6ce4cb195da7dc775107bdccb915257b1da0b01af93401b1f43'}
-  - {seq: 1, role: markers, filename: assets/KR6r0128_001.markers.yaml, hash: 'sha256:ce5024189e3a3b292477309af684fee0861d22426fc9917d5fedd05848951e95'}
+  - {seq: 1, role: markers, filename: assets/KR6r0128_001.markers.yaml, hash: 'sha256:975a1ded815b22411e5a4278b0f18413e48825ee4eda44debb7d8a76baaf6c08'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 寺塔記
   type: juan
   level: 1
-hash: sha256:f678626e81fff5227d40294e2b57c8102fb47f49cc92f1373be0ce5ebc661385
+hash: sha256:3a86002349c7ab4e5220efc13efa07b3fd2a5d0e262edbc25565a893147fe80d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
